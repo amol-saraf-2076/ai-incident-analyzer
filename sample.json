@@ -1,0 +1,9 @@
+{
+  "service": "api",
+  "recent_deployment": true,
+  "windows": [
+    {"requests": 2500, "errors": 9, "p95_ms": 310},
+    {"requests": 2520, "errors": 72, "p95_ms": 810},
+    {"requests": 2500, "errors": 120, "p95_ms": 960}
+  ]
+}
